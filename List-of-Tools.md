@@ -21,7 +21,10 @@
 
 # HSLayers NG
 * **version:**
-* **description:** 
+* **description:**  
+  * a new generation of HSLayers. It extends the OpenLayers 3 functionality and takes some ideas from the original 
+HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework and is more lightweight in general.
+  *  is built in a modular way which enables the modules to be freely attached and removed as far as the dependencies for each of them are satisfied. The dependency checking is done automatically.
 * **references**: 
   * **about:** 
   * **documentation:** 
