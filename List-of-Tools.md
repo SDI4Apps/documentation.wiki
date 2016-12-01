@@ -25,13 +25,13 @@
 # Geoserver
 * **version:** 2.7.6
 * **description:** 
-  * an open source software server written in Java that allows users to share and edit geospatial data
-  * designed for interoperability, it publishes data from any major spatial data source using open standards
-  * allows you to display your spatial information to the world
-  * implementing the Web Map Service (WMS) standard, GeoServer can create maps in a variety of output formats
-  * integrates OpenLayers making map generation quick and easy
+  * an open source software server that allows users to share and edit geospatial data
+  * publishes data from any major spatial data source using open standards
+  * can create maps in a variety of output formats
+  * implementing the Web Map Service (WMS) standard, the Web Feature Service (WFS) standard 
+  * integration of OpenLayers making map generation quick and easy
+  * written in Java
   * built on Geotools, an open source Java GIS toolkit
-  * conforms to the Web Feature Service (WFS) standard, which permits the actual sharing and editing of the data that is used to generate the maps. Others can incorporate your data into their websites and applications, freeing your data and permitting greater transparency.
 * **references**: 
   * **about:** 
   * **documentation:** 
