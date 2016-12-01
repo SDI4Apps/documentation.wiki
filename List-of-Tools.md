@@ -1,6 +1,7 @@
 # Apache
 * **version:** 2.4
-* **description:** An open-source HTTP server with PHP module. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.
+* **description:** 
+  * a secure, efficient and extensible open source server that provides HTTP services in sync with the current HTTP standards
 * **references**: 
   * **about:** https://httpd.apache.org/
   * **documentation:** https://httpd.apache.org/docs/2.4/
@@ -13,18 +14,19 @@
   * **documentation:** 
 
 # Geoserver
-* **version:** 2.8.2 (ve skutku Geoserver 2.7.6)
+* **version:** 2.7.6
 * **description:** 
 * **references**: 
   * **about:** 
   * **documentation:** 
 
-# HSLayers NG
-* **version:**
+# HSLayers
+* **version:** New generation
 * **description:**  
-  * a new generation of HSLayers. It extends the OpenLayers 3 functionality and takes some ideas from the original 
+  * a new generation of HSLayers
+  * extends the OpenLayers 3 functionality and takes some ideas from the original 
 HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework and is more lightweight in general.
-  *  is built in a modular way which enables the modules to be freely attached and removed as far as the dependencies for each of them are satisfied. The dependency checking is done automatically.
+  * built in a modular way which enables the modules to be freely attached and removed as far as the dependencies for each of them are satisfied. The dependency checking is done automatically.
 * **references**: 
   * **about:** http://ng.hslayers.org/
   * **deliverables:** http://sdi4apps.eu/wp-content/uploads/2014/05/d3.2.1_enablers_deployment-first_release_v04.pdf
