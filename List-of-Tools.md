@@ -41,11 +41,16 @@
   * **documentation:** 
 
 # LayMan
+* **contributors:** CCSS
 * **version:**
-* **description:** 
+* **description:**
+  * A tool to easily upload, publish and secure geodata.
+  * When geodata goes public, several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper privileges can display the data. LayMan - the Layer Manager - sorts it out for you.
+  * LayMan is not a standalone application. It is a publishing tool that is supposed to be a part of a larger system, consisting at least of some authentication mechanism (we use Liferay), database (PostGIS) and map server (GeoServer). Beside that, we use a map application to show the maps and Styler to style the published layers. Map and Styler are part of the Liferay portal, and they are connected through CAS to GeoServer to authenticate for secured layers. The full integration with a metadata catalogue (Micka) is foreseen as well.
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** https://github.com/CCSS-CZ/layman/wiki
+  * **code source:** https://github.com/CCSS-CZ/layman
+  * **LayMan REST API:** https://docs.google.com/document/d/1riv5nUIPkJF1hk9cAfevtTWjJVZ02TSFg_M7J3Dt48M/edit
 
 # Liferay
 * **version:** 6.2 GA6
@@ -118,11 +123,15 @@
   * **documentation:** 
 
 # Proxy4ows
+* **contributors:** CCSS, HSRS
 * **version:**
 * **description:** 
+  * Convert OGC WCS and WFS to OGC WMS for easy access from the client.
+  * An Open Source server program, which enables to visualize and work with large vector data and raster data in the web environment. It basically transforms OGC Web Feature Service and OGC Web Coverage Service to OGC Web Map Service calls. It can be also used for transformation of the original data into server-unsupported coordinate reference system, including OGC WMS.
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **project pages:** http://proxy4ows.org/
+  * **about:** http://proxy4ows.org/about/
+  * **code source:** git clone git://git.ccss.cz/hsrs/owsproxy.git proxy4ows
 
 # SensLog
 * **version:**
@@ -132,8 +141,12 @@
   * **documentation:** 
 
 # Statusmanager
+* **contributors:** HSRS
 * **version:**
 * **description:** 
+  * A part of HS Layers.
+  * is PHP script, which reads and writes state of the map (using PHP Session id), so that user, while page reloading, get’s the state, he got before leaving.
+  * is used as server-side file-handler. Often we need some data, to be offered to the user as file for downloading. Or user sends file, and we need to get it’s content. This simple script enables this javascript <–> file object connection.
 * **references**: 
   * **about:** 
   * **documentation:** 
