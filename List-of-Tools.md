@@ -74,8 +74,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **version:** 6.4.2
 * **description:** an Open Source platform for publishing spatial data and interactive mapping applications to the web 
   * a geographic data rendering engine written in C
-  * allows you create “geographic image maps” that can direct users to content
-  * the same application serves as a “map engine” for other portions of the site, providing spatial context where needed
+  * serves as a “map engine” for other portions of the site, providing spatial context where needed
   * in its most basic form, MapServer is a CGI program that sits inactive on your Web server. When a request is sent to MapServer, it uses information passed in the request URL and the Mapfile to create an image of the requested map.
 * **references**: 
   * **about:** http://mapserver.org/about.html
