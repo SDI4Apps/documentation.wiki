@@ -174,6 +174,11 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **project pages:** http://proxy4ows.org/
   * **about:** http://proxy4ows.org/about/
   * **source code:** `git clone git://git.ccss.cz/hsrs/owsproxy.git proxy4ows`
+* **dependecies**:
+  * [MapServer](#mapserver) - a map server, acts as WFS and WMS client and as Proxy4OWS back-end server
+  * [GDAL](#gdal) - http://gdal.org acts WCS client, enables data parsing
+  * [OWSLib](#owslib) - http://sourceforge.net/apps/trac/owslib/ supports data parsing
+
 
 # SensLog
 * **version:**
