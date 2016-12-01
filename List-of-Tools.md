@@ -73,10 +73,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # MapServer
 * **version:** 6.4.2
-* **description:** an Open Source platform for publishing spatial data and interactive mapping applications to the web 
+* **description:** 
+  * an open source platform for publishing spatial data and interactive mapping applications to the web 
   * a geographic data rendering engine written in C
   * serves as a “map engine” for other portions of the site, providing spatial context where needed
-  * in its most basic form, MapServer is a CGI program that sits inactive on your Web server. When a request is sent to MapServer, it uses information passed in the request URL and the Mapfile to create an image of the requested map.
 * **references**: 
   * **about:** http://mapserver.org/about.html
   * **documentation:** http://mapserver.org/pdf/MapServer-64.pdf
@@ -84,21 +84,13 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 # MICKA
 * **version:**
 * **description:** 
-  * is a software for spatial data / services metadata management according to ISO, OGC and INSPIRE standards
-  * System is able to implement any standard based on XML document. For implementation, a separate administration module is required.
-  * These standards are implemented:
+  * a software for spatial data / services metadata management according to ISO, OGC and INSPIRE standards
+  * is able to implement any standard based on XML document
+  * in default, these standards are implemented:
     * Spatial data metadata (ISO 19115)
     * Spatial services metadata (ISO 19119)
     * Feature catalog (ISO 19110)
     * Dublin Core metadata (ISO 15836)
-  * According to user’s privileges, user can:
-    * query metadata
-    * create and add metadata
-    * administrate
-      * Metadata tree editing (Editing profiles)
-      * Contact management (This module if available for editing user in "Add contact" dialog)
-      * Bach INSPIRE check module
-      * User management 
 * **references**: 
   * **about:** https://geoportal.gov.cz/php/micka5/?ak=help
   * **documentation:** 
