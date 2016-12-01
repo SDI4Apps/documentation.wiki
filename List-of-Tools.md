@@ -118,7 +118,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
     * Feature catalog (ISO 19110)
     * Dublin Core metadata (ISO 15836)
 * **references**: 
-  * **about:** https://geoportal.gov.cz/php/micka5/?ak=help
+  * **about:**
   * **documentation:** 
 
 # pgRouting
