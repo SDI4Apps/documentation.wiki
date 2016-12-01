@@ -54,10 +54,12 @@
 
 # Liferay
 * **version:** 6.2 GA6
-* **description:** 
+* **description:** Liferay Portal is a free and open source enterprise portal software product written in Java. Liferay includes a built-in web content management system allowing users to build websites and portals as an assembly of themes, pages, portlets/gadgets and a common navigation.
 * **references**: 
-  * **about:** 
+  * **about:** https://www.liferay.com
   * **documentation:** 
+    * https://docs.liferay.com/portal/6.2/
+    * https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/what-is-liferay
 
 # MapServer
 * **version:** 6.4.2
@@ -69,8 +71,23 @@
 # MICKA
 * **version:**
 * **description:** 
+  * is a software for spatial data / services metadata management according to ISO, OGC and INSPIRE standards
+  * System is able to implement any standard based on XML document. For implementation, a separate administration module is required.
+  * These standards are implemented:
+    * Spatial data metadata (ISO 19115)
+    * Spatial services metadata (ISO 19119)
+    * Feature catalog (ISO 19110)
+    * Dublin Core metadata (ISO 15836)
+  * According to user’s privileges, user can:
+    * query metadata
+    * create and add metadata
+    * administrate
+      * Metadata tree editing (Editing profiles)
+      * Contact management (This module if available for editing user in "Add contact" dialog)
+      * Bach INSPIRE check module
+      * User management 
 * **references**: 
-  * **about:** 
+  * **about:** https://geoportal.gov.cz/php/micka5/?ak=help
   * **documentation:** 
 
 # Oracle Java
