@@ -46,11 +46,15 @@
 * **description:**
   * A tool to easily upload, publish and secure geodata.
   * When geodata goes public, several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper privileges can display the data. LayMan - the Layer Manager - sorts it out for you.
-  * LayMan is not a standalone application. It is a publishing tool that is supposed to be a part of a larger system, consisting at least of some authentication mechanism (we use Liferay), database (PostGIS) and map server (GeoServer). Beside that, we use a map application to show the maps and Styler to style the published layers. Map and Styler are part of the Liferay portal, and they are connected through CAS to GeoServer to authenticate for secured layers. The full integration with a metadata catalogue (Micka) is foreseen as well.
 * **references**: 
   * **about:** https://github.com/CCSS-CZ/layman/wiki
-  * **code source:** https://github.com/CCSS-CZ/layman
+  * **source code:** https://github.com/CCSS-CZ/layman
   * **LayMan REST API:** https://docs.google.com/document/d/1riv5nUIPkJF1hk9cAfevtTWjJVZ02TSFg_M7J3Dt48M/edit
+* **dependencies**:
+  * Liferay - authentification, showing maps and styling published layers
+  * PostGIS - database
+  * GeoServer - map server
+  * Micka - a metadata catalogue
 
 # Liferay
 * **version:** 6.2 GA6
