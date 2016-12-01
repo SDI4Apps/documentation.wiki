@@ -74,8 +74,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 # LayMan
 * **version:**
 * **description:**
+  * LayMan = Layer Manager
   * a tool to easily upload, publish and secure geodata
-  * when geodata goes public, several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper privileges can display the data. LayMan - the Layer Manager - sorts it out for you
+  * enables geodata to go public
+  * several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper privileges can display the data
 * **references**: 
   * **about:** https://github.com/CCSS-CZ/layman/wiki
   * **source code:** https://github.com/CCSS-CZ/layman
