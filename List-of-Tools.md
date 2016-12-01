@@ -6,6 +6,15 @@
   * **about:** https://httpd.apache.org/
   * **documentation:** https://httpd.apache.org/docs/2.4/
 
+# Apache Tomcat
+* **version:** 7
+* **description:** 
+  * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
+  * .......
+* **references**: 
+  * **about:** https://httpd.apache.org/
+  * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
+
 # ExtJS
 * **version:** 4.2.1
 * **description:** 
@@ -35,6 +44,13 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # HSProxy
 * **version:**
+* **description:** 
+* **references**: 
+  * **about:** 
+  * **documentation:** 
+
+# Java
+* **version:** 7
 * **description:** 
 * **references**: 
   * **about:** 
@@ -81,7 +97,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **about:** http://mapserver.org/about.html
   * **documentation:** http://mapserver.org/pdf/MapServer-64.pdf
 
-# MICKA
+# Micka
 * **version:**
 * **description:** 
   * a software for spatial data / services metadata management according to ISO, OGC and INSPIRE standards
@@ -93,13 +109,6 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
     * Dublin Core metadata (ISO 15836)
 * **references**: 
   * **about:** https://geoportal.gov.cz/php/micka5/?ak=help
-  * **documentation:** 
-
-# Oracle Java
-* **version:** 7
-* **description:** 
-* **references**: 
-  * **about:** 
   * **documentation:** 
 
 # pgRouting
@@ -140,20 +149,21 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 # Proj4js
 * **version:**
 * **description:** 
+  * a JavaScript library to transform coordinates from one coordinate system to another, including datum transformations
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** http://proj4js.org/
+  * **source code:** https://github.com/proj4js/proj4js
 
 # Proxy4ows
-* **contributors:** CCSS, HSRS
 * **version:**
 * **description:** 
-  * Convert OGC WCS and WFS to OGC WMS for easy access from the client.
-  * An Open Source server program, which enables to visualize and work with large vector data and raster data in the web environment. It basically transforms OGC Web Feature Service and OGC Web Coverage Service to OGC Web Map Service calls. It can be also used for transformation of the original data into server-unsupported coordinate reference system, including OGC WMS.
+  * an open source server program, which enables to visualize and work with large vector data and raster data in the web environment
+  * converts OGC WCS and WFS to OGC WMS for easy access from the client
+  * can be also used for transformation of the original data into server-unsupported coordinate reference system
 * **references**: 
   * **project pages:** http://proxy4ows.org/
   * **about:** http://proxy4ows.org/about/
-  * **code source:** git clone git://git.ccss.cz/hsrs/owsproxy.git proxy4ows
+  * **source code:** `git clone git://git.ccss.cz/hsrs/owsproxy.git proxy4ows`
 
 # SensLog
 * **version:**
@@ -166,19 +176,12 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **contributors:** HSRS
 * **version:**
 * **description:** 
-  * A part of HS Layers.
+  * a part of HS Layers
   * is PHP script, which reads and writes state of the map (using PHP Session id), so that user, while page reloading, get’s the state, he got before leaving.
   * is used as server-side file-handler. Often we need some data, to be offered to the user as file for downloading. Or user sends file, and we need to get it’s content. This simple script enables this javascript <–> file object connection.
 * **references**: 
   * **about:** 
   * **documentation:** 
-
-# Tomcat
-* **version:** 7
-* **description:** The Apache Tomcat® software is an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies. The Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket specifications are developed under the Java Community Process.
-* **references**: 
-  * **about:** https://httpd.apache.org/
-  * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
 
 # Virtuoso
 * **version:** 7.2
@@ -190,6 +193,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 # WebGLayer
 * **version:**
 * **description:** 
+  * a JavaScript library focused on fast interactive visualization of big multidimensional spatial data through linked views
+  * is based on WebGL and uses GPU for fast rendering and filtering. 
+  * can visualize hundreds of thousand of features with several attributes through heatmap, point symbol map
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** https://github.com/jezekjan/WebGLayer/wiki
+  * **documentation:** https://github.com/jezekjan/webglayer/wiki/API-reference
+  * **source code:** https://github.com/jezekjan/webglayer
