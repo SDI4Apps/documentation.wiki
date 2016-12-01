@@ -3,7 +3,7 @@
 * **description:** Open-source HTTP server with PHP module. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.
 * **references**: 
   * **about:** https://httpd.apache.org/
-  * **documentation:** https://httpd.apache.org/
+  * **documentation:** https://httpd.apache.org/docs/2.4/
 
 # ExtJS
 * **version:** 4.2.1
