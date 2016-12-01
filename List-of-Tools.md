@@ -183,12 +183,11 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** 
 
 # Statusmanager
-* **contributors:** HSRS
 * **version:**
 * **description:** 
   * a part of HS Layers
-  * is PHP script, which reads and writes state of the map (using PHP Session id), so that user, while page reloading, get’s the state, he got before leaving.
-  * is used as server-side file-handler. Often we need some data, to be offered to the user as file for downloading. Or user sends file, and we need to get it’s content. This simple script enables this javascript <–> file object connection.
+  * is PHP script, which reads and writes state of the map (using PHP Session id), so that user, while page reloading, get’s the state, he got before leaving
+  * is used as server-side file-handler and enables javascript <–> file object connection
 * **references**: 
   * **about:** 
   * **documentation:** 
