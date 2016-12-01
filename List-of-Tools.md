@@ -83,10 +83,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **source code:** https://github.com/CCSS-CZ/layman
   * **LayMan REST API:** https://docs.google.com/document/d/1riv5nUIPkJF1hk9cAfevtTWjJVZ02TSFg_M7J3Dt48M/edit
 * **dependencies**:
-  * [Liferay Portal](https://github.com/SDI4Apps/documentation/wiki/List-of-Tools#liferay-portal) - authentification, showing maps and styling published layers
-  * PostGIS - database
-  * GeoServer - map server
-  * Micka - a metadata catalogue
+  * [Liferay Portal](#liferay-portal) - authentification, showing maps and styling published layers
+  * [PostGIS](#postgis) - database
+  * [GeoServer](#geoserver) - map server
+  * [Micka](#micka) - a metadata catalogue
 
 # Liferay Portal
 * **version:** 6.2 GA6
@@ -108,7 +108,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** http://mapserver.org/pdf/MapServer-64.pdf
 
 # Micka
-* **version:**
+* **version:** 5.030
 * **description:** 
   * a software for spatial data / services metadata management according to ISO, OGC and INSPIRE standards
   * is able to implement any standard based on XML document
