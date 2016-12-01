@@ -25,13 +25,13 @@
 * **description:**  
   * a new generation of HSLayers
   * extends the OpenLayers 3 functionality and takes some ideas from the original 
-HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework and is more lightweight in general.
-  * built in a modular way which enables the modules to be freely attached and removed as far as the dependencies for each of them are satisfied. The dependency checking is done automatically.
+HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework and is more lightweight in general
+  * built in a modular way which enables the modules to be freely attached and removed as far as the dependencies for each of them are satisfied, the dependency checking is done automatically
 * **references**: 
   * **about:** http://ng.hslayers.org/
-  * **deliverables:** http://sdi4apps.eu/wp-content/uploads/2014/05/d3.2.1_enablers_deployment-first_release_v04.pdf
   * **source code:** https://github.com/hslayers/hslayers-ng
   * **examples:** http://ng.hslayers.org/examples/
+  * **deliverables:** http://sdi4apps.eu/wp-content/uploads/2014/05/d3.2.1_enablers_deployment-first_release_v04.pdf
 
 # HSProxy
 * **version:**
@@ -48,11 +48,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** 
 
 # LayMan
-* **contributors:** CCSS
 * **version:**
 * **description:**
-  * a tool to easily upload, publish and secure geodata.
-  * when geodata goes public, several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper privileges can display the data. LayMan - the Layer Manager - sorts it out for you.
+  * a tool to easily upload, publish and secure geodata
+  * when geodata goes public, several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper privileges can display the data. LayMan - the Layer Manager - sorts it out for you
 * **references**: 
   * **about:** https://github.com/CCSS-CZ/layman/wiki
   * **source code:** https://github.com/CCSS-CZ/layman
@@ -63,14 +62,14 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * GeoServer - map server
   * Micka - a metadata catalogue
 
-# Liferay
+# Liferay Portal
 * **version:** 6.2 GA6
-* **description:** Liferay Portal is a free and open source enterprise portal software product written in Java. Liferay includes a built-in web content management system allowing users to build websites and portals as an assembly of themes, pages, portlets/gadgets and a common navigation.
+* **description:** 
+  * a free and open source enterprise portal software product written in Java
+  * includes a built-in web content management system allowing users to build websites and portals as an assembly of themes, pages, portlets/gadgets and a common navigation
 * **references**: 
   * **about:** https://www.liferay.com
-  * **documentation:** 
-    * https://docs.liferay.com/portal/6.2/
-    * https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/what-is-liferay
+  * **documentation:** https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/what-is-liferay
 
 # MapServer
 * **version:** 6.4.2
