@@ -1,4 +1,4 @@
-# Apache 2.4 + PHP
+# Apache 2.4
 # ExtJS 4.2.1
 # Geoserver 2.8.2 – (ve skutku Geoserver 2.7.6)
 # HSLayers NG
@@ -10,6 +10,7 @@
 # MICKA
 # Oracle Java 7
 # pgRouting
+# PHP
 # phpPgAdmin
 # PostGIS
 # PostgreSQL 9.5
