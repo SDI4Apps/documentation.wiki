@@ -38,7 +38,7 @@
   * **source code:** https://github.com/geoserver/geoserver 
 
 # HSLayers
-* **version:** New generation
+* **version:** NG (New Generation)
 * **description:**  
   * a new generation of HSLayers
   * extends the OpenLayers 3 functionality and takes some ideas from the original 
