@@ -33,8 +33,9 @@
   * written in Java
   * built on Geotools, an open source Java GIS toolkit
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** http://geoserver.org/about/ 
+  * **documentation:** http://docs.geoserver.org/
+  * **source code>** https://github.com/geoserver/geoserver 
 
 # HSLayers
 * **version:** New generation
