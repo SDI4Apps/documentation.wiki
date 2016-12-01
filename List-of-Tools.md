@@ -26,8 +26,10 @@
 HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework and is more lightweight in general.
   *  is built in a modular way which enables the modules to be freely attached and removed as far as the dependencies for each of them are satisfied. The dependency checking is done automatically.
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** http://ng.hslayers.org/
+  * **deliverables:** http://sdi4apps.eu/wp-content/uploads/2014/05/d3.2.1_enablers_deployment-first_release_v04.pdf
+  * **source code:** https://github.com/hslayers/hslayers-ng
+  * **examples:** http://ng.hslayers.org/examples/
 
 # HSProxy
 * **version:**
