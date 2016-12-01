@@ -35,7 +35,7 @@
 * **references**: 
   * **about:** http://geoserver.org/about/ 
   * **documentation:** http://docs.geoserver.org/
-  * **source code>** https://github.com/geoserver/geoserver 
+  * **source code:** https://github.com/geoserver/geoserver 
 
 # HSLayers
 * **version:** New generation
