@@ -203,6 +203,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **version:**
 * **description:**
   * processes sensor observations produced by external (static or mobile) devices
+  * contains API in form of web-services in JSON language or in standardized form using OGC SOS version 1.0.0
   * module for collecting VGI data enables to store features containing point geometry, standard attributes and additional connected multimedia files
   * written in Java version 6
 * **references:** 
