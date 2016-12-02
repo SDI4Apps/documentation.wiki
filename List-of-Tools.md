@@ -201,10 +201,17 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # SensLog
 * **version:**
-* **description:** 
-* **references**: 
+* **description:**
+  * processes sensor observations produced by external (static or mobile) devices
+  * module for collecting VGI data enables to store features containing point geometry, standard attributes and additional connected multimedia files
+  * written in Java version 6
+* **references:** 
   * **about:** 
-  * **documentation:** 
+  * **documentation:**
+  * **source code:** https://github.com/mkepka/senslog
+* **dependencies:**
+  * [PostgreSQL](#postgresql)
+  * [PostGIS](#postgis)
 
 # Statusmanager
 * **version:**
