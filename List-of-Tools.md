@@ -209,8 +209,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:**
   * **source code:** https://github.com/mkepka/senslog
   * **deliverables:** http://sdi4apps.eu/project-information/deliverables/
-      * d 3.3.1 Open API Design and First Release v01
-        
+      * d 3.3.1 Open API Design and First Release v01  
 * **dependencies:**
   * [PostgreSQL](#postgresql)
   * [PostGIS](#postgis)
