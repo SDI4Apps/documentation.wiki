@@ -45,6 +45,7 @@
   * a translator library for raster and vector geospatial data formats
 * **references:**
   * **about**: http://www.gdal.org/
+  * **documantation:** http://trac.osgeo.org/gdal/
 
 # HSLayers
 * **version:** NG (New Generation)
