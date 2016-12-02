@@ -140,7 +140,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **references**: 
   * **about:** http://php.net
   * **documentation:** http://php.net/manual/en/index.php
-  * **dependecies**:
+* **dependecies**:
     * [Apache](#apache) - a module of web server
 
 
