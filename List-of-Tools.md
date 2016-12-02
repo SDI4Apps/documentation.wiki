@@ -69,9 +69,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 # Java
 * **version:** 7
 * **description:** 
+  * Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** https://www.java.com/en/
+  * **documentation:** https://docs.oracle.com/javase/7/docs/api/
 
 # jQuery
 * **version:** 1.12.0
