@@ -199,7 +199,6 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * [GDAL](#gdal) - http://gdal.org acts WCS client, enables data parsing
   * [OWSLib](#owslib) - http://sourceforge.net/apps/trac/owslib/ supports data parsing
 
-
 # SensLog
 * **version:**
 * **description:** 
