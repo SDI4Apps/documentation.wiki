@@ -74,6 +74,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **references**: 
   * **about:** 
   * **documentation:** http://api.jquery.com/
+  * **source code:** http://code.jquery.com/jquery-1.12.0.js
 
 # LayMan
 * **version:**
