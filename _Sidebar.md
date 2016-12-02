@@ -3,5 +3,4 @@ Choose your role.
 * [User](https://github.com/SDI4Apps/documentation/wiki/User)
 
 [List of Available Tools](https://github.com/SDI4Apps/documentation/wiki/List-of-Tools)
-[A](*https://github.com/SDI4Apps/documentation/wiki/List-of-Tools/#Apache)
  
