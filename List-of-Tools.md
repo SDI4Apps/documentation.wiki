@@ -191,7 +191,6 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * converts OGC WCS and WFS to OGC WMS for easy access from the client
   * can be also used for transformation of the original data into server-unsupported coordinate reference system
 * **references**: 
-  * **project pages:** http://proxy4ows.org/
   * **about:** http://proxy4ows.org/about/
   * **source code:** `git clone git://git.ccss.cz/hsrs/owsproxy.git proxy4ows`
 * **dependecies**:
@@ -209,6 +208,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **about:** 
   * **documentation:**
   * **source code:** https://github.com/mkepka/senslog
+  * **deliverables:**
+      * d 3.3.1 Open API Design and First Release v01 http://sdi4apps.eu/project-information/deliverables/
 * **dependencies:**
   * [PostgreSQL](#postgresql)
   * [PostGIS](#postgis)
