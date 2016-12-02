@@ -73,7 +73,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers
 * **references**: 
   * **about:** 
-  * **documentation:** http://api.jqueryui.com/1.12/
+  * **documentation:** http://api.jquery.com/
 
 # LayMan
 * **version:**
