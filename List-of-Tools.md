@@ -17,9 +17,10 @@
 
 # ExtJS
 * **version:** 4.2.1
-* **description:** 
+* **description:**
+  * a pure JavaScript application framework that works on all modern browsers from IE6 to the latest version of Chrome
 * **references**: 
-  * **about:** 
+  * **about:** http://docs.sencha.com/extjs/4.2.1/
   * **documentation:** 
 
 # Geoserver
