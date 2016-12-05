@@ -25,6 +25,15 @@
   * **about:** http://docs.sencha.com/extjs/4.2.1/
   * **documentation:** 
 
+# GDAL
+* **version:** 1.10
+* **description:**
+  * GDAL = Geospatial Data Abstraction Library
+  * a translator library for raster and vector geospatial data formats
+* **references:**
+  * **about**: http://www.gdal.org/
+  * **documantation:** http://trac.osgeo.org/gdal/
+
 # Geoserver
 * **version:** 2.7.6
 * **description:** 
@@ -39,15 +48,6 @@
   * **about:** http://geoserver.org/about/ 
   * **documentation:** http://docs.geoserver.org/
   * **source code:** https://github.com/geoserver/geoserver 
-
-# GDAL
-* **version:** 1.10
-* **description:**
-  * Geospatial Data Abstraction Library
-  * a translator library for raster and vector geospatial data formats
-* **references:**
-  * **about**: http://www.gdal.org/
-  * **documantation:** http://trac.osgeo.org/gdal/
 
 # HSLayers
 * **version:** NG (New Generation)
