@@ -137,6 +137,13 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** 
 
 # OWSLib
+* **version:**
+* **description:**
+  *  a Python package for client programming with Open Geospatial Consortium (OGC) web service interface standards, and their related content models
+* **references**: 
+  * **about:**
+  * **documentation:** https://geopython.github.io/OWSLib/
+  * **source code:** git clone git://github.com/geopython/OWSLib.git
 
 # pgRouting
 * **version:**
