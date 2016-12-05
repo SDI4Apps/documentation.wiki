@@ -87,7 +87,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **source code:** http://code.jquery.com/jquery-1.12.0.js
 
 # LayMan
-* **version:**
+* **version:** 1.0
 * **description:**
   * LayMan = Layer Manager
   * a tool to easily upload, publish and secure geodata
@@ -173,7 +173,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * [PostgreSQL](#postgresql) - a database system
 
 # PostGIS
-* **version:**
+* **version:** 2.0.6
 * **description:**
   * an extension to the PostgreSQL object-relational database system which allows GIS (Geographic Information Systems) objects to be stored in the database
   * a spatial database extender for PostgreSQL object-relational database
