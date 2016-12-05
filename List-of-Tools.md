@@ -219,7 +219,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * [OWSLib](#owslib) - http://sourceforge.net/apps/trac/owslib/ supports data parsing
 
 # SensLog
-* **version:**
+* **version:** 1.0
 * **description:**
   * processes sensor observations produced by external (static or mobile) devices
   * contains API in form of web-services in JSON language or in standardized form using OGC SOS version 1.0.0
@@ -230,7 +230,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:**
   * **source code:** https://github.com/mkepka/senslog
   * **deliverables:** http://sdi4apps.eu/project-information/deliverables/
-      * d 3.3.1 Open API Design and First Release v01  
+      * d 3.3.1 Open API Design and First Release v01
+      * d 3.3.2 Open api FINAL release
 * **dependencies:**
   * [PostgreSQL](#postgresql)
   * [PostGIS](#postgis)
