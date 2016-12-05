@@ -172,10 +172,12 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # PostgreSQL
 * **version:** 9.5
-* **description:** 
+* **description:**
+  * a open source object-relational database system (ORDBMS) based on POSTGRES, Version 4.2
+  * supports a large part of the SQL standard and offers many modern features, such as complex queries, foreign keys, triggers,updatable views, transactional integrity, multiversion concurrency control.
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** https://www.postgresql.org/about/
+  * **documentation:** https://www.postgresql.org/docs/9.5/static/index.html
 
 # Proj4js
 * **version:**
