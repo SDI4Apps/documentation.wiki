@@ -165,7 +165,11 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # PostGIS
 * **version:**
-* **description:** 
+* **description:**
+  * an extension to the PostgreSQL object-relational database system which allows GIS (Geographic Information Systems) objects to be stored in the database
+  * a spatial database extender for PostgreSQL object-relational database
+  * adds support for geographic objects allowing location queries to be run in SQL
+
 * **references**: 
   * **about:** 
   * **documentation:** 
