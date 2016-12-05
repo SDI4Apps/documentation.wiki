@@ -41,7 +41,7 @@
   * **source code:** https://github.com/geoserver/geoserver 
 
 # GDAL
-* **version:**
+* **version:** 1.10
 * **description:**
   * Geospatial Data Abstraction Library
   * a translator library for raster and vector geospatial data formats
@@ -174,7 +174,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **about:** http://www.postgis.net/
   * **documentation:** http://postgis.net/documentation/
 * **dependencies:**
-  * [PostgreSQL](#postgresql)
+  * [PostgreSQL](#postgresql) - a database system
+  * [GDAL](#gdal) - raster support
 
 # PostgreSQL
 * **version:** 9.5
