@@ -143,7 +143,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **references**: 
   * **about:**
   * **documentation:** https://geopython.github.io/OWSLib/
-  * **source code:** git clone git://github.com/geopython/OWSLib.git
+  * **source code:** `git clone git://github.com/geopython/OWSLib.git`
 
 # pgRouting
 * **version:**
