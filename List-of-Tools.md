@@ -173,6 +173,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **references**: 
   * **about:** http://www.postgis.net/
   * **documentation:** http://postgis.net/documentation/
+* **dependencies:**
+  * [PostgreSQL](#postgresql)
 
 # PostgreSQL
 * **version:** 9.5
