@@ -157,11 +157,11 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
     * [Apache](#apache) - a module of web server
 
 # phpPgAdmin
-* **version:**
-* **description:** 
+* **version:** 5.1
+* **description:**
+  * a web-based administration tool for PostgreSQL, perfect for PostgreSQL DBAs, newbies, and hosting services
 * **references**: 
-  * **about:** 
-  * **documentation:** 
+  * **about:** http://phppgadmin.sourceforge.net/doku.php?id=start
 
 # PostGIS
 * **version:**
