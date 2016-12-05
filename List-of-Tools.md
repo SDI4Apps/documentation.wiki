@@ -64,9 +64,10 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # HSProxy
 * **version:**
-* **description:** 
+* **description:**
+  * a Python script, which enables calls from the map application to various remote servers, for example to WMS server, which is (for security reasons) not possible to do directly
 * **references**: 
-  * **about:** 
+  * **about:** http://hslayers.org/introduction/proxy.html
   * **documentation:** 
 
 # Java
