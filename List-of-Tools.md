@@ -14,7 +14,7 @@
   * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
   * .......
 * **references**: 
-  * **about:** https://httpd.apache.org/
+  * **about:** http://tomcat.apache.org/
   * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
 
 # ExtJS
