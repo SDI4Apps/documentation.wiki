@@ -82,7 +82,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **description:**
   * a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers
 * **references**: 
-  * **about:** 
+  * **about:** http://jquery.com/
   * **documentation:** http://api.jquery.com/
   * **source code:** http://code.jquery.com/jquery-1.12.0.js
 
@@ -99,8 +99,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **LayMan REST API:** https://docs.google.com/document/d/1riv5nUIPkJF1hk9cAfevtTWjJVZ02TSFg_M7J3Dt48M/edit
 * **dependencies**:
   * [Liferay Portal](#liferay-portal) - authentification, showing maps and styling published layers
-  * [PostGIS](#postgis) - database
-  * [GeoServer](#geoserver) - map server
+  * [PostGIS](#postgis) - a database systen
+  * [GeoServer](#geoserver) - a software server allowing users to share and edit geospatial data 
   * [Micka](#micka) - a metadata catalogue
 
 # Liferay Portal
@@ -159,9 +159,11 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 # phpPgAdmin
 * **version:** 5.1
 * **description:**
-  * a web-based administration tool for PostgreSQL, perfect for PostgreSQL DBAs, newbies, and hosting services
+  * a web-based administration tool for PostgreSQL
 * **references**: 
   * **about:** http://phppgadmin.sourceforge.net/doku.php?id=start
+* **dependencies:**
+  * [PostgreSQL](#postgresql) - a database system
 
 # PostGIS
 * **version:**
@@ -175,7 +177,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** http://postgis.net/documentation/
 * **dependencies:**
   * [PostgreSQL](#postgresql) - a database system
-  * [GDAL](#gdal) - raster support
+  * [GDAL](#gdal) - ensures raster support
 
 # PostgreSQL
 * **version:** 9.5
