@@ -178,6 +178,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **references**: 
   * **about:** https://www.postgresql.org/about/
   * **documentation:** https://www.postgresql.org/docs/9.5/static/index.html
+  * **source code:** `git clone git://git.postgresql.org/git/postgresql.git`
 
 # Proj4js
 * **version:**
