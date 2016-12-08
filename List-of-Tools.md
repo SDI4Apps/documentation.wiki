@@ -11,8 +11,9 @@
 # Apache Tomcat
 * **version:** 7
 * **description:** 
+  * web server and web container (implements Java Servlet API) 
+  * provides a "pure Java" HTTP web server environment in which Java code can run
   * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
-  * .......
 * **references**: 
   * **about:** http://tomcat.apache.org/
   * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
