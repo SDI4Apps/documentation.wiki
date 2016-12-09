@@ -123,7 +123,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * serves as a “map engine” for other portions of the site, providing spatial context where needed
 * **references**: 
   * **about:** http://mapserver.org/about.html
-  * **documentation:** http://mapserver.org/pdf/MapServer-64.pdf
+  * **documentation:** http://www.mapserver.org/pdf/MapServer.pdf
 
 # Micka
 * **version:** 5.030
