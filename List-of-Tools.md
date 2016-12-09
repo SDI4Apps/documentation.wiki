@@ -15,7 +15,7 @@
   * provides a "pure Java" HTTP web server environment in which Java code can run
   * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket
  technologies
-  * only as part of [Liferay Portal](#liferay-portal) without standard administration tools
+  * on the SDI4Apps platform, installed only as a part of [Liferay Portal](#liferay-portal), standard administration tools are not avilable
 * **references**: 
   * **about:** http://tomcat.apache.org/
   * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
