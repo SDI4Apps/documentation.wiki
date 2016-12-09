@@ -160,7 +160,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** 
 
 # PHP
-* **version:**
+* **version:** 7.0
 * **description:** 
   * PHP is a widely-used open source general-purpose scripting language that is especially suited for web development and can be embedded into HTML
   * used as an Apache module 
