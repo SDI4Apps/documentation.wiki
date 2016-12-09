@@ -117,7 +117,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **about:** https://www.liferay.com
   * **documentation:** https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/what-is-liferay
 * **dependencies**:
-  * [Apache Tomcat](#Apache Tomcat) - installed as part of [Liferay Portal](#liferay-portal)
+  * [Apache Tomcat](#Apache Tomcat) - installed as a part of Liferay Portal
 
 # MapServer
 * **version:** 7.0.3
