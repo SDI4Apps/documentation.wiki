@@ -116,7 +116,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/what-is-liferay
 
 # MapServer
-* **version:** 7.0.1
+* **version:** 7.0.3
 * **description:** 
   * an open source platform for publishing spatial data and interactive mapping applications to the web 
   * a geographic data rendering engine written in C
