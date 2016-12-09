@@ -13,7 +13,9 @@
 * **description:** 
   * web server and web container (implements Java Servlet API) 
   * provides a "pure Java" HTTP web server environment in which Java code can run
-  * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
+  * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket
+ technologies
+  * only as part of [Liferay Portal](#liferay-portal) without standard administration tools
 * **references**: 
   * **about:** http://tomcat.apache.org/
   * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
@@ -114,6 +116,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 * **references**: 
   * **about:** https://www.liferay.com
   * **documentation:** https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/what-is-liferay
+* **dependencies**:
+  * [Apache Tomcat](#Apache Tomcat) - installed as part of [Liferay Portal](#liferay-portal)
 
 # MapServer
 * **version:** 7.0.3
