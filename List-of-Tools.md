@@ -154,7 +154,14 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
 
 # pgRouting
 * **version:**
-* **description:** 
+* **description:**
+  * applicable to any topological network as long as it is a topological network dataset consisting of nodes and links (a road network, an electricity distribution grids or a utility pipelines)
+  * implements the OpenLS Routing Service interface and adds methods to permit for more generic route calculations that supports a wider set of potential use cases 
+  * supports an extensive set of network analysis algorithms - enables not only point-to-point routing but also generate service areas, calculate optimal routes for reaching a specific set of destinations in the shortest possible time
+  * the public methods of the greatest interest in the OpenAPI:
+     * GetShortestPath
+     * GetOptimalRoute
+     * GetReachableArea
 * **references**: 
   * **about:** 
   * **documentation:** 
