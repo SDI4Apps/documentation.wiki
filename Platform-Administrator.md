@@ -1,4 +1,4 @@
-# What you should do?
+# What should you do?
 
 ## Install new instance of SDI4Apps platform on cloud
  * Supported clouds:
