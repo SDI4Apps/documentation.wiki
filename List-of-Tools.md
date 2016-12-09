@@ -176,7 +176,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * [PostgreSQL](#postgresql) - a database system
 
 # PostGIS
-* **version:** 2.0.6
+* **version:** 2.3
 * **description:**
   * an extension to the PostgreSQL object-relational database system which allows GIS (Geographic Information Systems) objects to be stored in the database
   * a spatial database extender for PostgreSQL object-relational database
@@ -190,7 +190,7 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * [GDAL](#gdal) - ensures raster support
 
 # PostgreSQL
-* **version:** 9.5
+* **version:** 9.6
 * **description:**
   * a open source object-relational database system (ORDBMS) based on POSTGRES, Version 4.2
   * supports a large part of the SQL standard and offers many modern features, such as complex queries, foreign keys, triggers,updatable views, transactional integrity, multiversion concurrency control.
