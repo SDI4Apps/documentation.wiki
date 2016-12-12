@@ -32,7 +32,7 @@ Provided by [MapServer](list-of-tools#mapserver).
 * permits application scenarios where any number of users can collaborate to build or maintain a centrally managed/stored dataset
 
 ## Catalog Service (CSW)
-Provided by MICKA.
+Provided by [MICKA](list-of-tools#micka).
 
 **Description:**
 * enables data discovery using a metadata catalog service
