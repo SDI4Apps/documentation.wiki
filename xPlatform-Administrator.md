@@ -13,6 +13,8 @@
 
 ## Manage Virtuoso
  * http://{host}:8890
+   * home/ubuntu/liferay-portal-6.2-ce-ga6/tomcat-7.0.62/webapps/SensLog/WEB-INF/database.properties
+   * login:liferay pass:somepass
    * {host} is URL address of platform instance
 
 ## SensLog
