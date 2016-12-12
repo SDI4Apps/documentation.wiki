@@ -1,20 +1,20 @@
 # CONTENT
 * **Basic OpenAPI Services**
-  * [Web Map Service](#webmapservice)
-  * [Web Feature Service](#webfeatureservice)
-  * [Transactional Web Feature Service](#transactionalwebfeatureservice)
-  * [Catalog Service](#catalogservice)
-  * [Routing Service](#routingservice)
-  * [Data Management Service](#datamanagementservice)
-  * [Authentication Service](#authenticationservice)
+  * [Web Map Service](#web-map-service-wms)
+  * [Web Feature Service](#web-feature-service-wfs)
+  * [Transactional Web Feature Service](#transactional-web-feature-service)
+  * [Catalog Service](#catalog-service-csw)
+  * [Routing Service](#routing-service)
+  * [Data Management Service](#data-management-service)
+  * [Authentication Service](#authentication-service)
 * **Advanced OpenAPI Services**
-  * [Search Service](#searchservice)
-  * [Sensor Data Service](#Sensordataservice)
-  * [Feature Synchronization Service](#featuresynchronizationservice)
-  * [Tile Download Service](#tiledownloadservice)
-  * [Extended Storage Service](#extendedstorageservice)
-  * [Analytics and Modelling Service](#analyticsandmodellingservice)
-  * [Custom Data Services](#customdataservices)
+  * [Search Service](#search-service)
+  * [Sensor Data Service](#sensor-data-service)
+  * [Feature Synchronization Service](#feature-synchronization-service)
+  * [Tile Download Service](#tile-download-service)
+  * [Extended Storage Service](#extended-storage-service)
+  * [Analytics and Modelling Service](#analytics-and-modelling-service)
+  * [Custom Data Services](#custom-data-services)
 
 
 # Basic OpenAPI Services
