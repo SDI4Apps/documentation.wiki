@@ -19,7 +19,7 @@
 
 # Basic OpenAPI Services
 
-## Web Map Service (WMS) [^](#)
+## Web Map Service (WMS) [:arrow_up:](#)
 Provided by [MapServer](list-of-tools#mapserver).
 
 **Description:**
