@@ -16,10 +16,10 @@
   * [Analytics and Modelling Service](#analytics-and-modelling-service)
   * [Custom Data Services](#custom-data-services)
 
-
+***
 # Basic OpenAPI Services
 
-## Web Map Service (WMS) [:arrow_up:](#)
+## Web Map Service (WMS) [:arrow_up:](#) 
 Provided by [MapServer](list-of-tools#mapserver).
 
 **Description:**
@@ -32,7 +32,7 @@ Provided by [MapServer](list-of-tools#mapserver).
 * **Web Map Context (WMC) 1.1**
   * permits persistent storage and recall of map states and conscious compositions created during user sessions
 
-## Web Feature Service (WFS)
+## Web Feature Service (WFS) [:arrow_up:](#) 
 Provided by [MapServer](list-of-tools#mapserver).
 
 **Description:**
@@ -45,18 +45,18 @@ Provided by [MapServer](list-of-tools#mapserver).
 * **Filter Encoding 1.0**
   * permits advanced spatial filters to be applied to queries, in principle allowing for spatial analysis operations being handled directly by the MapServer
 
-## Transactional Web Feature Service (WFS-T)
+## Transactional Web Feature Service (WFS-T) [:arrow_up:](#) 
 **Description:**
 * now a part of the core specification of WFS
 * permits application scenarios where any number of users can collaborate to build or maintain a centrally managed/stored dataset
 
-## Catalog Service (CSW)
+## Catalog Service (CSW) [:arrow_up:](#) 
 Provided by [MICKA](list-of-tools#micka).
 
 **Description:**
 * enables data discovery using a metadata catalog service
 
-## Routing Service
+## Routing Service [:arrow_up:](#) 
 Provided by [pgRouting](list-of-tools#pgRouting).
 
 **Description:**
@@ -68,7 +68,7 @@ Provided by [pgRouting](list-of-tools#pgRouting).
   * _GetOptimalRoute_
   * _GetReachableArea_
 
-## Data Management Service
+## Data Management Service [:arrow_up:](#) 
 Provided by [LayMan](list-of-tools#layman).
 
 **Description:**
@@ -76,7 +76,7 @@ Provided by [LayMan](list-of-tools#layman).
 * uploads vector and raster files, imports rasters into the PostGIS database, creates metadata records in MIcKA metadata catalogue and publishes layers in GeoServer
 * REST resources
 
-## Authentication Service
+## Authentication Service [:arrow_up:](#) 
 Provided by CAS (Central Authentication Service) server.
  
 **Description:**
@@ -84,10 +84,10 @@ Provided by CAS (Central Authentication Service) server.
 * use of OpenID allows you to use an existing account to sign in to multiple websites, without needing to create new passwords
 * Web API, REST API
 
+***
+# Advanced OpenAPI Services 
 
-# Advanced OpenAPI Services
-
-## Search Service
+## Search Service [:arrow_up:](#) 
 Provided by SOLR.
 
 **Description:**
@@ -96,7 +96,7 @@ Provided by SOLR.
 * the search can successively be refined by a faceted query mechanism, allowing the user to drill into search results specifying further criteria based on the values of some attribute
 
 
-## Sensor Data Service
+## Sensor Data Service [:arrow_up:](#) 
 Provided by SensLog.
 
 **Description:**
@@ -105,14 +105,14 @@ Provided by SensLog.
 * for specific issues, can provide current status of the sensor network using Orion Context Broker
 * Orion Context Broker together with Complex Event Processing represents a system of alerts for defined situations
 
-## Feature Synchronization Service
+## Feature Synchronization Service [:arrow_up:](#) 
 Provided by json-patch.
 
 **Description:**
 * enables editing and adding features to an existing vector layer while offline
 * permits data to be “checked back into” the original layer on a server side and potential concurrent editing conflicts to be resolved
 
-## Tile Download Service
+## Tile Download Service [:arrow_up:](#)
 Provided by TileLoader.
 
 **Description:**
@@ -121,14 +121,14 @@ Provided by TileLoader.
 * applies an approach based on caching of map tile files in device memory, this means that the file is downloaded from the server and stored in a folder structure on the device itself from where it is accessed using a device specific or CDV file URL
 * client applications that call the API and stores data on the device must take care to ‘clean up after themselves’ once a cache is replaced so that precious memory is not gradually ‘eaten up’ by successive tile download operations
 
-## Extended Storage Service
+## Extended Storage Service [:arrow_up:](#) 
 Provided by [Virtuoso](list-of-tools#virtuoso).
 
 **Description:**
 * implements respectively SPARQL and GeoSPARQL end-points
 * enables easy integration of Open Data published as RDF – and integration of these and spatial data by means of GeoSPARQL queries
 
-## Analytics and Modelling Service
+## Analytics and Modelling Service [:arrow_up:](#)
 Provided by AreaSuitabilityModel.
 
 **Description:**
@@ -137,7 +137,7 @@ Provided by AreaSuitabilityModel.
   * Open Transport Map
   * Smart Points of Interest
 
-## Custom Data Services
+## Custom Data Services [:arrow_up:](#)
 
 **Description:**
 * **RemoteStorage API**
