@@ -2,7 +2,7 @@
 * **Basic OpenAPI Services**
   * [Web Map Service](#web-map-service-wms)
   * [Web Feature Service](#web-feature-service-wfs)
-  * [Transactional Web Feature Service](#transactional-web-feature-service)
+  * [Transactional Web Feature Service](#transactional-web-feature-service-wfs-t)
   * [Catalog Service](#catalog-service-csw)
   * [Routing Service](#routing-service)
   * [Data Management Service](#data-management-service)
