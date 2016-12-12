@@ -14,3 +14,6 @@
 ## Manage Virtuoso
  * http://{host}:8890
    * {host} is URL address of platform instance
+
+## SensLog
+ * http://{host}/SensLog
