@@ -1,7 +1,7 @@
 # Basic OpenAPI Services
 
 ## Web Map Service (WMS)
-Provided by MapServer.
+Provided by [MapServer](list-of-tools#mapserver).
 
 **Description:**
 * **Web Map Service (WMS) 1.3.0**
@@ -14,7 +14,7 @@ Provided by MapServer.
   * permits persistent storage and recall of map states and conscious compositions created during user sessions
 
 ## Web Feature Service (WFS)
-Provided by MapServer.
+Provided by [MapServer](list-of-tools#mapserver).
 
 **Description:**
 * **Web Feature Service (WFS) 2.0**
@@ -38,7 +38,7 @@ Provided by MICKA.
 * enables data discovery using a metadata catalog service
 
 ## Routing Service
-Provided by pgRouting.
+Provided by [pgRouting](list-of-tools#pgRouting).
 
 **Description:**
 * applicable to any topological network as long as it is a topological network dataset consisting of nodes and links (a road network, an electricity distribution grids or a utility pipelines)
@@ -50,7 +50,7 @@ Provided by pgRouting.
   * _GetReachableArea_
 
 ## Data Management Service
-Provided by LayMan.
+Provided by [LayMan](list-of-tools#layman).
 
 **Description:**
 * web GUI that allows user on a single click to publish his or her geodata
@@ -103,7 +103,7 @@ Provided by TileLoader.
 * client applications that call the API and stores data on the device must take care to ‘clean up after themselves’ once a cache is replaced so that precious memory is not gradually ‘eaten up’ by successive tile download operations
 
 ## Extended Storage Service
-Provided by Virtuoso.
+Provided by [Virtuoso](list-of-tools#virtuoso).
 
 **Description:**
 * implements respectively SPARQL and GeoSPARQL end-points
