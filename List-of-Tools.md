@@ -64,6 +64,8 @@ HSLayers library, but doesn’t use Ext3 as the frontend JavaScript framework an
   * **documentation:** ....
   * **source code:** https://github.com/hslayers/hslayers-ng
   * **examples:** http://ng.hslayers.org/examples/
+* **dependencies**:
+  * [Python](#python)
 
 # HSProxy
 * **version:**
