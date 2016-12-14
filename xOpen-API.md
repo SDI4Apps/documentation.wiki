@@ -85,7 +85,7 @@ Provided by CAS (Central Authentication Service) server.
 * Web API, REST API
 
 ***
-# Advanced OpenAPI Services 
+# Advanced OpenAPI Services  [:arrow_up:](#)
 
 ## Search Service
 Provided by SOLR.
@@ -120,7 +120,7 @@ Provided by TileLoader.
 * applies an approach based on caching of map tile files in device memory, this means that the file is downloaded from the server and stored in a folder structure on the device itself from where it is accessed using a device specific or CDV file URL
 * client applications that call the API and stores data on the device must take care to ‘clean up after themselves’ once a cache is replaced so that precious memory is not gradually ‘eaten up’ by successive tile download operations
 
-## Extended Storage Service [:arrow_up:](#) 
+## Extended Storage Service
 Provided by [Virtuoso](list-of-tools#virtuoso).
 
 **Description:**
