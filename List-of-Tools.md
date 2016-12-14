@@ -16,9 +16,20 @@
   * an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket
  technologies
   * on the SDI4Apps platform, installed only as a part of [Liferay Portal](#liferay-portal), standard administration tools are not avilable
-* **references**: 
+* **references:** 
   * **about:** http://tomcat.apache.org/
   * **documentation:** http://tomcat.apache.org/tomcat-7.0-doc/
+
+# Apache Solr
+
+* **description:**
+  * an open source enterprise search platform
+  * highly reliable, scalable and fault tolerant, providing distributed indexing, replication and load-balanced querying, automated failover and recovery, centralized configuration and more
+* **references:**
+  * **about:** http://lucene.apache.org/solr/
+  * **quick start:** http://lucene.apache.org/solr/quickstart.html
+  * **documentation:** https://cwiki.apache.org/confluence/display/solr/Apache+Solr+Reference+Guide
+  * **source code:** https://github.com/apache/lucene-solr
 
 # ExtJS
 * **version:** 4.2.1
