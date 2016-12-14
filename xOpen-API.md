@@ -2,7 +2,6 @@
 * **Basic OpenAPI Services**
   * [Web Map Service](#web-map-service-wms)
   * [Web Feature Service](#web-feature-service-wfs)
-  * [Transactional Web Feature Service](#transactional-web-feature-service-wfs-t)
   * [Catalog Service](#catalog-service-csw)
   * [Routing Service](#routing-service)
   * [Data Management Service](#data-management-service)
@@ -42,13 +41,12 @@ Provided by [MapServer](list-of-tools#mapserver).
   * spatial data are represented as GML
   * requests may be in the form of SOAP/XML or simple HTTP Get requests
   * service responses are by default encoded as XML but may optionally be set to return GeoJSON
+* **Transactional Web Feature Service (WFS-T)**
+  * now a part of the core specification of WFS
+  * permits application scenarios where any number of users can collaborate to build or maintain a centrally managed/stored dataset 
 * **Filter Encoding 1.0**
   * permits advanced spatial filters to be applied to queries, in principle allowing for spatial analysis operations being handled directly by the MapServer
 
-## Transactional Web Feature Service (WFS-T)
-**Description:**
-* now a part of the core specification of WFS
-* permits application scenarios where any number of users can collaborate to build or maintain a centrally managed/stored dataset 
 
 ## Catalog Service (CSW)
 Provided by [MICKA](list-of-tools#micka).
