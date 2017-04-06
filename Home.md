@@ -2,6 +2,8 @@
 
 The SDI4Apps platform is a cloud-based geospatial application hosting environment that virtualizes the hardware and operating system infrastructure from the perspective of organizations using the platform. In addition to providing server power and operating system, the platform is pre-configured with selected server applications, each of which expose standard or non-standard APIs.
 
+Explore the user's possibilities offered by the SDI4Apps platform on our [portal.sdi4apps.eu](http://portal.sdi4apps.eu/)!
+
 Choose your role
 * **Platform Administrator** (UNDER CONSTRUCTION)
 * **User** (UNDER CONSTRUCTION)
