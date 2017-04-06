@@ -5,7 +5,7 @@ The SDI4Apps platform is a cloud-based geospatial application hosting environmen
 **Portal SDI4Apps**
 Explore the user's possibilities offered by the SDI4Apps platform on [portal.sdi4apps.eu](http://portal.sdi4apps.eu/)!
 
-You can use [Portal Quick Guide](https://github.com/SDI4Apps/documentation/wiki/Portal-Quick-Guide) to learn how to add new data into map, create your own map composition, share your map with friends and much more!
+You can use [Portal SDI4Apps Quick Guide](https://github.com/SDI4Apps/documentation/wiki/Portal-SDI4Apps-Quick-Guide) to learn how to add new data into map, create your own map composition, share your map with friends and much more!
 
 Choose your role
 * **Platform Administrator** (UNDER CONSTRUCTION)
