@@ -6,7 +6,7 @@ Map Tab on [portal.sdi4apps.eu](http://portal.sdi4apps.eu/) allows you to view s
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/MapCompositions.png?raw=true) Map Compositions
 A list of available map compositions. Each map composition is defined by a list of layers in pre-defined order and its spatial extent.
 
-The list of map compositions can be restricted to current map extent (_Filter by map extent_) or to map compositions created by you (_Only mine_).
+The list of map compositions can be restricted to current map extent (_**Filter by map extent**_) or to map compositions created by you (_**Only mine**_). As you are hovering mouse cursor over each map composition in the list, spatial extent of each map composition is shown in the map. Therefore, you are able to select a map composition that covers the area you are interested in.
 
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/ManageAndStyle.png?raw=true) Manage and Style Layers
 Baselayers and other map content of currently viewed map composition.
