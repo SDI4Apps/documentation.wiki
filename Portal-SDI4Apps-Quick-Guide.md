@@ -8,6 +8,8 @@ A list of available map compositions. Each map composition is defined by a list 
 
 The list of map compositions can be restricted to current map extent (_**Filter by map extent**_) or only to map compositions created by you (_**Only mine**_). As you are hovering the mouse cursor over each map composition in the list, the spatial extent of each map composition is shown in the map. Therefore, you are able to select a map composition that covers the area you are interested in.
 
+If you would like to share selected map composition with others on social networks, you can easily do it by clicking ![](https://raw.githubusercontent.com/SDI4Apps/documentation/fa4f9c96f8277efc8545169104e4e85ffff2f33e/images/share.png).
+
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/ManageAndStyle.png?raw=true) Manage and Style Layers
 Baselayers and other map content of currently viewed map composition.
 
