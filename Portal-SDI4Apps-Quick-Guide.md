@@ -13,7 +13,7 @@ If you would like to share selected map composition with others on social networ
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/ManageAndStyle.png?raw=true) Manage and Style Layers
 Base layers and other map content of currently viewed map composition.
 
-Only one base layer can be shown on the map at once. The one currently shown base layer is written in bold. If you do not want to show any base layer in your map, you can turn them off (![](https://github.com/SDI4Apps/documentation/blob/master/images/showHideLayer.png?raw=true)).
+Only one base layer can be shown on the map at once. The one currently shown base layer is written in bold. If you do not want to show any base layer in your map, you can turn them all off (![](https://github.com/SDI4Apps/documentation/blob/master/images/showHideLayer.png?raw=true)).
 
 In Map Content, all layers already added to the map are listed. You can change the order of layers by dragging a layer to a new position in the list. It will affect visualization of the map. Each layer can be turned off using ![](https://github.com/SDI4Apps/documentation/blob/master/images/showHideLayer.png?raw=true).
 
