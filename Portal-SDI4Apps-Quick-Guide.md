@@ -24,7 +24,7 @@ You can choose spatial data offered by Catalogue or you can add external data in
 
 By default, Catalogue offers only data overlapping with current map extent (_**Filter by map extent**_). You can further filter results according to Fulltext, keywords, organisation and order them by title, date stamp or extent similarity.
 
-Metadata of each result is available when you click on its title. You can see data extent in the map (blue polygon) or you can zoom to data extent when it is not in current map extent. You can add the data to map and then change the order of layers and properties of the new layer in the Manage and Style Layers Tab.
+Metadata of each result is available when you click on its title. You can see the data extent on the map (blue polygon) or you can zoom to data extent when it is not in current map extent. You can add the data to map and then change the order of layers and properties of the new layer in the [Manage and Style Layers Tab](#-manage-and-style-layers).
 
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/Routing.png?raw=true) Routing
 
