@@ -8,10 +8,11 @@ Explore the user's possibilities offered by the SDI4Apps platform on [portal.sdi
 You can use [Portal SDI4Apps Quick Guide](Portal-SDI4Apps-Quick-Guide) to learn how to add new data to the map, create your own map composition, share your map with friends and much more!
 
 ### **Run your own SDI4Apps platform**
-If you would like to explore the full potential of the SDI4Apps platform, run your own SDI4Apps platform following [these hints](xPlatform-Administrator).
+If you would like to explore the full potential of the SDI4Apps platform, run your own SDI4Apps platform following [the SDI4Apps Platform Administrator Guide](#SDI4Apps-Platform-Administrator-Guide).
 
-Choose your role:
-* **Platform Administrator** (UNDER CONSTRUCTION)
-* **User** (UNDER CONSTRUCTION)
+Advantages of running your own SDI4Apps platform:
+**Platform Administrator**
+* 
+**User**
 
 ### [List of Available Tools (alphabethical order)](List-of-Tools)
