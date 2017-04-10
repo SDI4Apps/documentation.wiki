@@ -17,6 +17,8 @@ Only one base layer can be shown on the map at once. The one currently shown bas
 
 In Map Content, all layers already added to the map are listed. You can change the order of layers by dragging a layer to a new position in the list. It will affect visualization of the map. Each layer can be turned off using ![](https://github.com/SDI4Apps/documentation/blob/master/images/showHideLayer.png?raw=true).
 
+When you click on a layer in the list, you can view layer's properties such as opacity, scale range, and legend. You can adjust the layer opacity to fit your purpose. Using layer's toolbar, you can zoom to the layer extent (![](https://github.com/SDI4Apps/documentation/blob/master/images/zoomTo.png?raw=true)), change layer settings (![](https://github.com/SDI4Apps/documentation/blob/master/images/settings.png?raw=true)), change layer title or scale range (![](https://github.com/SDI4Apps/documentation/blob/master/images/titleAndScale.png?raw=true)) or remove the layer from the map (![](https://github.com/SDI4Apps/documentation/blob/master/images/removeLayer.png?raw=true)).
+
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/AddLayers.png?raw=true) Add Layers
 You can choose spatial data offered by Catalogue or you can add external data in various formats.
 
