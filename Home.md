@@ -11,8 +11,11 @@ You can use [Portal SDI4Apps Quick Guide](Portal-SDI4Apps-Quick-Guide) to learn 
 If you would like to explore the full potential of the SDI4Apps platform, run your own SDI4Apps platform following [the SDI4Apps Platform Administrator Guide](#SDI4Apps-Platform-Administrator-Guide).
 
 Advantages of running your own SDI4Apps platform:
+
 **Platform Administrator**
-* 
+
+*  
+
 **User**
 
 ### [List of Available Tools (alphabethical order)](List-of-Tools)
