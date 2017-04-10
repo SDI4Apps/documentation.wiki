@@ -37,6 +37,7 @@ Embed Map Tool allows you to embed your map into your website or to share the ma
 When you finish your map creation, you can easily save your map composition and then get to it anytime you want.
 
 ## Sensors
+6 examples how sensor data can be presented using SDI4Apps platform tools.
 
 ## Semantic Query
-
+Query Builder for semantic data.
