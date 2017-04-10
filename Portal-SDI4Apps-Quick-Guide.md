@@ -22,6 +22,8 @@ When you click on a layer in the list, you can view layer's properties such as o
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/AddLayers.png?raw=true) Add Layers
 You can choose spatial data offered by Catalogue or you can add external data in various formats.
 
+By default, Catalogue offers only data in current map extent (_**Filter by map extent**_). You can filter results also according to full text, keywords, organisation and order them by title, date stamp or extent similarity.
+
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/Routing.png?raw=true) Routing
 
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/EmbedMap.png?raw=true) Embed Map
