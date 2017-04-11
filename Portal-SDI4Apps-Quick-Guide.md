@@ -26,6 +26,10 @@ By default, Catalogue offers only data overlapping with current map extent (_**F
 
 Metadata of each result is available when you click on its title. You can see the data extent on the map (blue polygon) or you can zoom to data extent when it is not in current map extent. You can add the data to map and then change the order of layers and properties of the new layer in the [Manage and Style Layers Tab](#-manage-and-style-layers).
 
+If you want to add another data to the map, click _**External data**_ Tab. You can add data provided by WMS or data available online in KML or GeoJSON format.
+
+To add WMS data to the map, insert GetCapabilities request of the WMS service as URL. For other format, link directly to the source file.
+
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/Routing.png?raw=true) Routing
 
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/EmbedMap.png?raw=true) Embed Map
