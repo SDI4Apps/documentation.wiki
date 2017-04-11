@@ -18,3 +18,5 @@ Advantages of running your own SDI4Apps platform:
 *  furthermore, you can extend set of tools available on the platform as you need for your applications
 
 ### [List of Available Tools (alphabethical order)](List-of-Tools)
+
+### [Services provided by SDI4Apps platform](Open-API)
