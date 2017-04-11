@@ -22,13 +22,21 @@ When you click on a layer in the list, you can view layer's properties such as o
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/AddLayers.png?raw=true) Add Layers
 You can choose spatial data offered by Catalogue or you can add external data in various formats.
 
-By default, Catalogue offers only data overlapping with current map extent (_**Filter by map extent**_). You can further filter results according to Fulltext, keywords, organisation and order them by title, date stamp or extent similarity.
+By default, _**Catalogue**_ offers only data overlapping with current map extent (_**Filter by map extent**_). You can further filter results according to Fulltext, keywords, organisation and order them by title, date stamp or extent similarity.
 
 Metadata of each result is available when you click on its title. You can see the data extent on the map (blue polygon) or you can zoom to data extent when it is not in current map extent. You can add the data to map and then change the order of layers and properties of the new layer in the [Manage and Style Layers Tab](#-manage-and-style-layers).
 
-If you want to add another data to the map, click _**External data**_ Tab. You can add data provided by WMS or data available online in KML or GeoJSON format.
+If you want to add another data to the map, click _**External data**_ Tab.
 
-To add WMS data to the map, insert GetCapabilities request of the WMS service as URL. For other format, link directly to the source file.
+You can add data provided by WMS or data available online in KML or GeoJSON format. To add WMS data to the map, insert a GetCapabilities request of the WMS service as URL. An example of the GetCapabilities request of a WMS service:
+
+`http://geoportal.gov.cz/ArcGIS/services/CENIA/cenia_rt_III_vojenske_mapovani/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities`
+
+If the data is found, you can see and change its properties and, in the bottom, you can select layers provided by the WMS service that should be added to the map.
+
+For other formats, link directly to the source file.
+
+ 
 
 ### ![](https://github.com/SDI4Apps/documentation/blob/master/images/Routing.png?raw=true) Routing
 
