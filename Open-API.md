@@ -55,7 +55,7 @@ Provided by [MICKA](list-of-tools#micka).
 * enables data discovery using a metadata catalogue service
 
 ## Routing Service
-Provided by [pgRouting](list-of-tools#pgRouting).
+Provided by [pgRouting](list-of-tools#pgrouting).
 
 **Description:**
 * applicable to any topological network as long as it is a topological network dataset consisting of nodes and links (a road network, an electricity distribution grids or a utility pipelines)
