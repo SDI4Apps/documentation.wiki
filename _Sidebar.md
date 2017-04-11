@@ -1,6 +1,5 @@
-Choose your role
-* Platform Administrator
-* User
+[Explore portal.sdi4apps.eu](Portal-SDI4Apps-Quick-Guide)
+[Run our own SDI4Apps platform](SDI4Apps-Platform-Administrator-Guide)
 
-[List of Available Tools](https://github.com/SDI4Apps/documentation/wiki/List-of-Tools)
+[List of Available Tools](List-of-Tools)
  
