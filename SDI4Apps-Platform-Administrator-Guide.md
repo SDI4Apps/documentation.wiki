@@ -5,8 +5,8 @@
    * Amazon AWS
    * CERIT-SC OpenNebula
    * Google Computing Engine
- * https://github.com/SDI4Apps/cloud-platform/blob/master/README.md
- * After installing run your instance of platform by web browser with domain naime which you received from 
+ * follow the instructions of https://github.com/SDI4Apps/cloud-platform/blob/master/README.md
+ * after installing, run your instance of the platform by a web browser with domain name which you received from cloud administration interface
 
 ## Manage GeoServer
  * http://{host}/geoserver/web/
@@ -17,11 +17,10 @@
    * {host} is URL address of platform instance
  * [building a site with liferay web content] (https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/building-a-site-with-liferay-web-content)
  * Add user to site
- * Administration tools 
-   * [page management]
-   * content management
-   * [user management](https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/user-management)
-   * Configuration
+ * Administration tools
+   * [Web Content Management](https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/web-content-management)
+   * [User Management](https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/user-management)
+   * [Configuration](https://dev.liferay.com/discover/portal/-/knowledge_base/6-2/using-the-control-panel)
 
 
 
