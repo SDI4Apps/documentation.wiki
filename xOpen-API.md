@@ -36,7 +36,7 @@ Provided by [MapServer](list-of-tools#mapserver).
 
 **Description:**
 * **Web Feature Service (WFS) 2.0**
-  * permits download and transactions of spatial vector data between a HTTP server and client
+  * permits download and transactions of spatial vector data between an HTTP server and client
   * the client applications can access vector data for further processing or export to file formats
   * spatial data are represented as GML
   * requests may be in the form of SOAP/XML or simple HTTP Get requests
@@ -52,14 +52,14 @@ Provided by [MapServer](list-of-tools#mapserver).
 Provided by [MICKA](list-of-tools#micka).
 
 **Description:**
-* enables data discovery using a metadata catalog service
+* enables data discovery using a metadata catalogue service
 
 ## Routing Service
 Provided by [pgRouting](list-of-tools#pgRouting).
 
 **Description:**
 * applicable to any topological network as long as it is a topological network dataset consisting of nodes and links (a road network, an electricity distribution grids or a utility pipelines)
-* implements the OpenLS Routing Service interface and adds methods to permit for more generic route calculations that supports a wider set of potential use cases 
+* implements the OpenLS Routing Service interface and adds methods to permit for more generic route calculations that support a wider set of potential use cases 
 * supports an extensive set of network analysis algorithms - enables not only point-to-point routing but also generate service areas, calculate optimal routes for reaching a specific set of destinations in the shortest possible time
 * the public methods of the greatest interest in the OpenAPI:
   * _GetShortestPath_
@@ -70,8 +70,8 @@ Provided by [pgRouting](list-of-tools#pgRouting).
 Provided by [LayMan](list-of-tools#layman).
 
 **Description:**
-* web GUI that allows user on a single click to publish his or her geodata
-* uploads vector and raster files, imports rasters into the PostGIS database, creates metadata records in MIcKA metadata catalogue and publishes layers in GeoServer
+* web GUI that allows user with a single click to publish his or her geodata
+* uploads vector and raster files, imports rasters into the PostGIS database, creates metadata records in [Micka metadata catalogue](List-of-Tools#micka) and publishes layers in [GeoServer](List-of-Tools#geoserver)
 * REST resources
 
 ## Authentication Service
@@ -86,7 +86,7 @@ Provided by CAS (Central Authentication Service) server.
 # Advanced OpenAPI Services  [:arrow_up:](#)
 
 ## Search Service
-Provided by SOLR.
+Provided by [SOLR](List-of-Tools#apache-solr).
 
 **Description:**
 * performs a full-text search on the attribute values of the datasets, and returns the full REST representation of the objects fulfilling the criteria expressed in the search query
@@ -95,7 +95,7 @@ Provided by SOLR.
 
 
 ## Sensor Data Service
-Provided by SensLog.
+Provided by [SensLog](List-of-Tools#senslog).
 
 **Description:**
 * enables receiving, storing, analysing and publishing sensor data in various ways
@@ -141,4 +141,4 @@ Provided by AreaSuitabilityModel.
   * emulates the LocalStorage API but provides remote data persistence using key/value storage on the OpenAPI server instance
 * **GeoDoc Indexer & Searcher API**
   * an entirely custom index storage solution
-  * abstracts spatial data into so called GeoDocs and stores them in a full-text index (SOLR) and a spatial database engine (PostGIS)
+  * abstracts spatial data into so-called GeoDocs and stores them in a full-text index ([SOLR](List-of-Tools#apache-solr)) and a spatial database engine ([PostGIS](List-of-Tools#postgis))
