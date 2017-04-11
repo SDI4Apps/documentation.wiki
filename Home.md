@@ -11,11 +11,10 @@ You can use [Portal SDI4Apps Quick Guide](Portal-SDI4Apps-Quick-Guide) to learn 
 If you would like to explore the full potential of the SDI4Apps platform, run your own SDI4Apps platform following [the SDI4Apps Platform Administrator Guide](#SDI4Apps-Platform-Administrator-Guide).
 
 Advantages of running your own SDI4Apps platform:
-
-**Platform Administrator**
-
-*  
-
-**User**
+*  as a platform administrator, you can freely use all tools pre-installed on the platform to store and provide your spatial data following OGC standards
+*  you can use pre-installed tools to develop your own web map applications
+*  you can easily create and manage a content of your websites through an interface provided by LifeRay
+*  you can manage user accounts and their rights
+*  furthermore, you can extend set of tools available on the platform as you need for your applications
 
 ### [List of Available Tools (alphabethical order)](List-of-Tools)
