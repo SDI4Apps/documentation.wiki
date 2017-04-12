@@ -32,7 +32,7 @@ You can add data provided by WMS or data available online in KML or GeoJSON form
 
 `http://geoportal.gov.cz/ArcGIS/services/CENIA/cenia_rt_III_vojenske_mapovani/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities`
 
-If the data is found, you can see and change its properties and, in the bottom, you can select layers provided by the WMS service that should be added to the map.
+If the data is found, you can see (and change) its properties and, in the bottom, you can select layers provided by the WMS service that should be added to the map.
 
 For other formats, link directly to the source file.
 
